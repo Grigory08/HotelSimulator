@@ -1,0 +1,7 @@
+gitattributes
+# Установить автоматическое преобразование для всех текстовых файлов
+* text=auto
+
+# Явно указать какие файлы считать бинарными (не преобразовывать)
+*.{png,jpg,jpeg,gif,ico,pdf,zip,rar,7z,exe,dll,lib,obj,bin,so,dylib} binary
+*.{ttf,otf,woff,woff2,eot} binary

@@ -1,0 +1,3 @@
+C:/Users/popts/sites/hotels/Backend/build/CMakeFiles/hotel-backend.dir
+C:/Users/popts/sites/hotels/Backend/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/popts/sites/hotels/Backend/build/CMakeFiles/ZERO_CHECK.dir
