@@ -14,7 +14,8 @@
     "cstring": "cpp",
     "ctime": "cpp",
     "cwchar": "cpp",
-    "cwctype": "cpp"
+    "cwctype": "cpp",
+    "stdexcept": "cpp"
   },
   "terminal.integrated.defaultProfile.windows": "Command Prompt",
   "cmake.configureOnOpen": false,

@@ -9,6 +9,8 @@ private:
 
 public:
     DoubleSofaRoom(int roomNum) : Room(roomNum, RoomType::DOUBLE_SOFA, 85.0), singlePerson(false) {}
+    DoubleSofaRoom(int roomNum, double price) : Room(roomNum, RoomType::DOUBLE_SOFA, price), singlePerson(false) {}
+    
     
     double calculateCost(int days) const override {
         return singlePerson ? price * days * 0.7 : price * days;
@@ -20,7 +22,7 @@ public:
     }
     
     std::string getTypeString() const override {
-        return "Двухместный с диваном";
+        return "Dobule sofa";
     }
 };
 
